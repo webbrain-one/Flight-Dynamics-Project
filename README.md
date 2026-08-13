@@ -1,3 +1,5 @@
+
+
 <a name="readme-top"></a>
 
 <!-- PROJECT LOGO -->
@@ -73,6 +75,21 @@ To get a local copy up and running follow these simple example steps.
 * [OpenVSP](https://openvsp.org/download.php)
 
 ### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/yuriachermann/Flight-Dynamics-Project.git
+```
+
+2. Install the required dependencies:
+```bash
+pip install numpy scipy matplotlib fastapi uvicorn
+```
+
+3. Run the FastAPI server:
+```bash
+python run.py
+```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
